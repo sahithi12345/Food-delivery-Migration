@@ -8,6 +8,7 @@ import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
 
+// This is the CustomerController class, which is a REST controller responsible for handling HTTP requests related to customers. It uses the ICustomerService to perform business logic operations on customer data.
 // This controller handles all customer-related HTTP requests, such as creating, retrieving, updating, and deleting customers.
 @RestController
 @RequestMapping("/customers")
